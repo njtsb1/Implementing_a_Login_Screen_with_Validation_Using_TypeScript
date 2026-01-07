@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="theme-toggle">
+    <button id="toggleTheme">🌙/☀️</button>
+    <select id="languageSelect">
+      <option value="en-US">English</option>
+      <option value="pt-BR">Português</option>
+      <option value="es-ES">Español</option>
+    </select>
+  </div>
+
+  <div class="container">
+    <div class="login-box">
+      <h1 id="title">Login</h1>
+      <form id="loginForm">
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <button type="submit" id="submitBtn">Sign In</button>
+        <p id="error" class="error-message"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -8,6 +8,8 @@ Learning how to create a login screen using TypeScript and implement an authenti
 
 [Application](/login-page/login_typescript.png)
 
+<img width="1366" height="768" alt="login_typescript" src="https://github.com/user-attachments/assets/d214a5eb-0157-47c9-9cc7-f2b40a10aa18" />
+
 [LICENSE](/LICENSE)
 
 See [original repository](https://github.com/digitalinnovationone/trilha-react-desafio-4).
